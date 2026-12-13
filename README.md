@@ -1,8 +1,9 @@
 # Deep Learning Lab
 
-A collection of small, practical Deep Learning projects built while learning and applying core Deep Learning concepts and techniques.
+My Deep Learning study space, combining theory notes, labs, and small practical projects.
 
-This repository is mainly focused on hands-on practice. Each project applies a specific concept, architecture, or technique that I have learned during my Deep Learning journey.
+- **Study:** notes and labs for chapters 9–15 of *Hands-On Machine Learning with Scikit-Learn and PyTorch*, in [`hands-on-ml/`](hands-on-ml/).
+- **Projects:** small PyTorch projects applying core concepts, in [`neural-networks/`](neural-networks/).
 
 ## Projects
 
