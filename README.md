@@ -42,7 +42,7 @@ Larger and more complete Deep Learning projects will be maintained in separate r
 
 ## Current Progress
 
-- [x] Neural Networks
+- [ ] Neural Networks
 - [ ] Convolutional Neural Networks
 - [ ] Natural Language Processing
 - [ ] Transformers
